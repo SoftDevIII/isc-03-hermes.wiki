@@ -1,3 +1,6 @@
+
+![image](https://github.com/SoftDevIII/isc-03-hermes/assets/100800696/7f044a35-dc21-485a-9623-1bbcb60b2cd4)
+
 ## What is it? 
 It is JavaScript with syntax for types, i.e. it is a strongly typed programming language that is based on JavaScript.
 
