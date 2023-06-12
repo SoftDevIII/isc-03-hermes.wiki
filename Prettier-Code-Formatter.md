@@ -1,3 +1,5 @@
+![image](https://github.com/SoftDevIII/isc-03-hermes/assets/100800696/36e5c118-bef0-4cc2-857d-329f5ecbcd90)
+
 ## What is it? 
 It is a code formatter, compatible with many languages, with support for: 
 * JavaScript (including experimental functions) 
