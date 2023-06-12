@@ -71,10 +71,8 @@ See the following commands:
 
 `--check` is like `--write`, but only checks that the files are already formatted, instead of overwriting them.
 
-For more detailed instructions, including installation and configuration examples, please refer to Prettier's official documentation.
-
+For more detailed instructions, including installation and configuration examples, please refer to 
 [Prettier's official documentation](https://prettier.io/docs/en/index.html)
 
 Source that may be useful to you:
-
 [How to format code with Prettier in Visual Studio Code](https://www.digitalocean.com/community/tutorials/how-to-format-code-with-prettier-in-visual-studio-code-es)
