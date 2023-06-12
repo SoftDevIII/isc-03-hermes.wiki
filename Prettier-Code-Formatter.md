@@ -17,7 +17,7 @@ It is a code formatter, compatible with many languages, with support for:
 It integrates with most editors and helps us to tidy up our code to make it more readable and consistent. 
 It helps us to arrange our code so that it is easier to read(readable) and consistent. It is designed to automatically format code according to a predefined set of rules. 
 It removes all original styling* and ensures that all code outputted conforms to a consistent style. It takes code and reprints it from scratch taking line length into account.
-### For example:
+**For example:**
 `foo(arg1, arg2, arg3, arg4);`
 
 It fits on a single line, so it will stay as it is. However, if we encounter this situation:
