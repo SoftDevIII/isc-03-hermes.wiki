@@ -64,7 +64,9 @@ Add a .prettierignore to let your editor know which files not to touch, as well 
 `coverage`
 
 * Run Prettier using the CLI or enable automatic formatting in your code editor. 
+
 See the following commands:
+
 `npx prettier --write .`
 
 `yarn prettier --write .`
