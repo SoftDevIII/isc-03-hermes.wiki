@@ -31,7 +31,7 @@ This means that if you pass JavaScript code to TypeScript, it is guaranteed to e
 
 This also means that TypeScript never changes the behavior of your program based on the inferred types. That is, while you may see type errors during compilation, the type system itself has no influence on how your program performs when it runs.
 
-**How to use it:** 
+## How to use it?
 
 * Install TypeScript globally or locally within your project using a package manager such as npm or Yarn. 
 
