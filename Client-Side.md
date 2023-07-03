@@ -6,6 +6,7 @@ TypeScript is a programming language that is a superset of JavaScript. It adds s
 Configure typescript in react. To start a project with react you must run the following command:
 
 `npx create-react-app my-app --template typescript`
+
 or:
 
 `yarn create react-app my-app --template typescript`
@@ -13,6 +14,7 @@ or:
 The following command is used to add typescript to an existing react project:
 
 `npm install --save typescript @types/node @types/react @types/react-dom @types/jest`
+
 or:
 
 `yarn add typescript @types/node @types/react @types/react-dom @types/jest`
@@ -46,8 +48,10 @@ Configure Tailwind CSS in react.
 `npx tailwindcss init`
 - Add all the paths of your template files in tailwind.config.js by adding: "./src/**/*.{html,js}" at content: [],
 - Add in your main CSS file:
-> `@tailwind base;`
-> `@tailwind components;`
-> `@tailwind utilities;`
+`@tailwind base;`
+
+`@tailwind components;`
+
+`@tailwind utilities;`
 - Start the Tailwind CLI build process:
 `npx tailwindcss -i ./src/input.css -o ./dist/output.css --watch`
