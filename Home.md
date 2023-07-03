@@ -1,1 +1,1 @@
-Welcome to the isc-03-hermes wiki!
+Welcome to the Hermes Wiki!
