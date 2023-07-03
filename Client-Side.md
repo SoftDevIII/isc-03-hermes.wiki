@@ -23,6 +23,8 @@ or:
 Vite is a build tool and development server created by Evan You, the creator of Vue.js. It is designed to optimize the frontend development experience and focuses on fast, efficient bundling and hot module replacement (HMR). Vite leverages native ES modules in modern browsers, allowing for quick startup times during development. It supports various frontend frameworks such as Vue.js, React, and preact, along with TypeScript and JavaScript.
 
 ## **Vitest**
+It's a super fast testing framework that requires little configuration. Because Vitest and Vite use the same configuration file, it is simple to integrate Vitest into a Vue application.
+
 Vitest is the unit testing framework built on top of Vite and is an excellent unit test framework with many modern features such as:
 * Component testing for Vue, React, Svelte, Lit and more.
 * Out-of-the-box TypeScript and JSX support.
@@ -48,6 +50,7 @@ Configure Tailwind CSS in react.
 `npx tailwindcss init`
 - Add all the paths of your template files in tailwind.config.js by adding: "./src/**/*.{html,js}" at content: [],
 - Add in your main CSS file:
+
 `@tailwind base;`
 
 `@tailwind components;`
